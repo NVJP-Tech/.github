@@ -14,7 +14,6 @@ Bem-vindos ao perfil oficial da **NVJP Tech**. Somos um grupo de estudantes de *
 
 Atuamos como uma startup fictícia de desenvolvimento, onde cada projeto é uma oportunidade de aplicar padrões de engenharia de nível empresarial para resolver dores reais do mercado e da sociedade.
 
----
 
 ## 🏆 Conquista em Destaque — Next FIAP 2026
 
@@ -33,7 +32,6 @@ Nossa Software House é formada por especialistas focados em diferentes camadas 
 - **[@Jean Matheus](https://www.linkedin.com/in/jeanmatheusmoliveira)** — *Backend & Cloud Architecture.* Java, Spring Boot e persistência de dados escalável.
 - **[@Pedro Juchimiuk](https://www.linkedin.com/in/pedro-gustavo-juchimiuk/)** — *Database Modeling & QA.* Estruturas de dados e garantia de excelência de software.
 
----
 
 ## 💡 Propósito
 
@@ -41,7 +39,6 @@ Nosso objetivo é ir além do "funciona". Buscamos a excelência técnica atrav�
 
 *"A engenharia de software não é sobre construir o que é fácil, é sobre tornar o impossível escalável."*
 
----
 
 ## 🛠️ Portfólio de Inovação
 
@@ -59,7 +56,6 @@ Uma API RESTful complexa integrada ao Oracle Database para gestão autônoma de 
 **Contexto:** Gerenciamento de Empresas
 Aplicação web funcional utilizando JavaServer Pages (JSP) integrada a serviços em Cloud, replicando a experiência de atendimento especializado oferecida na loja física da Vinheria Agnello.
 
----
 
 ## 🚀 Tech Stack
 
@@ -70,7 +66,6 @@ Aplicação web funcional utilizando JavaServer Pages (JSP) integrada a serviço
 | **Bancos de Dados** | Oracle DB, PostgreSQL, MongoDB |
 | **Infra & Ferramentas** | Docker, GitFlow, Swagger, JUnit, AWS |
 
----
 
 ## 📬 Conexões e Oportunidades
 
