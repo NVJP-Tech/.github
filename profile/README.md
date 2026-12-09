@@ -1,10 +1,6 @@
 # 🔬 NVJP Tech — Software Engineering Studio
 
 <p align="center">
-  <img width="320" alt="NVJP Tech Logo" src="https://github.com/user-attachments/assets/1772ad49-d075-44de-9233-448383846fbb" />
-</p>
-
-<p align="center">
   <a href="https://github.com/NVJP-Tech/GATE_app">
     <img src="https://img.shields.io/badge/Next%20FIAP%202026-ClickBus%20Challenge%20Winner-F97316?style=flat-square" alt="Next FIAP 2026 - ClickBus Challenge Winner" />
   </a>
